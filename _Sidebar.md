@@ -9,7 +9,7 @@
 - [[Tray menu]]
 - [[Customise window]]
 - [[Skins]]
-- [[Per-app rules]]
+- [[App rules]]
 - [[Sounds]]
 - [[Do not disturb]]
 - [[Settings file]]
