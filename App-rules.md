@@ -1,4 +1,4 @@
-# Per-app rules
+# App rules
 
 You can treat each app differently. Open [[Customise window]] > **Apps**. Every app that has sent you a notification is listed there.
 
