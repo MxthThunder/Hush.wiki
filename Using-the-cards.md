@@ -16,7 +16,7 @@ For apps that don't have a reply box but do have their own buttons, the first bu
 
 ## The thin bar
 
-The thin bar on the card shows how long it has left. Hovering pauses it. You can set how long cards stay, or make them stay until closed, in [[Customise window]] > Motion or per app in [[Per-app rules]].
+The thin bar on the card shows how long it has left. Hovering pauses it. You can set how long cards stay, or make them stay until closed, in [[Customise window]] > Motion or per app in [[App rules]].
 
 ## Several notifications at once
 
