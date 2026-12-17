@@ -1,0 +1,1 @@
+Hush by Freddy Matthew R · [Download](https://github.com/MxthThunder/Hush/releases/latest) · [Report a problem](https://github.com/MxthThunder/Hush/issues)
