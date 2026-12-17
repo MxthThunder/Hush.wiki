@@ -8,7 +8,7 @@ Colours are `"#rrggbb"` or `"#rrggbbaa"` (aa = opacity). If the file has a mista
 | Key | Default | Meaning |
 |---|---|---|
 | `skin` | `"Pastel"` | Name of the current skin |
-| `rules` | `[]` | Per-app rules. See [[Per-app rules]] |
+| `rules` | `[]` | Per-app rules. See [[App rules]] |
 | `known_apps` | `[]` | Apps seen so far (listed in Customise > Apps) |
 
 ## `[appearance]`
