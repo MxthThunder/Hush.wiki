@@ -16,7 +16,7 @@ Pick one of 9 built-in looks: Pastel, Bubblegum, Sky pill, Minimal, Midnight, Gl
 | Extras | App badge, real app icons, time bar, clock, shadow |
 
 ## Colours
-Background (with opacity), border, text, secondary text and the accent palette. Each app gets one of the accent colours automatically unless a [[rule|Per-app rules]] gives it its own.
+Background (with opacity), border, text, secondary text and the accent palette. Each app gets one of the accent colours automatically unless a [[rule|App rules]] gives it its own.
 
 ## Motion
 | Setting | Options |
@@ -28,7 +28,7 @@ Background (with opacity), border, text, secondary text and the accent palette. 
 | Sound | Off, Soft, Chime, Mail, Pop or **File…** for your own. See [[Sounds]] |
 
 ## Apps
-Every app that has sent you a notification is listed. For each one you can set its own colour, how long its cards stay, or mute it. See [[Per-app rules]].
+Every app that has sent you a notification is listed. For each one you can set its own colour, how long its cards stay, or mute it. See [[App rules]].
 
 ## Behaviour
 | Setting | What it does |
