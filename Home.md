@@ -15,7 +15,7 @@ Hush hides Windows' plain notification banners and shows its own small pastel ca
 | Learn what the cards do | [[Using the cards]] |
 | Reply without leaving what you're doing | [[Replying]] |
 | Change how it looks | [[Customise window]] · [[Skins]] |
-| Treat some apps differently | [[Per-app rules]] |
+| Treat some apps differently | [[App rules]] |
 | Add or change sounds | [[Sounds]] |
 | Understand Do not disturb | [[Do not disturb]] |
 | Edit settings by hand | [[Settings file]] |
