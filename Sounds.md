@@ -17,7 +17,7 @@ In the tray menu, click **Sound** to cycle through the options, or set it in [[C
 The built-in options use the sound files that come with Windows in `C:\Windows\Media`, so they sound like native Windows.
 
 ## Mute sound for one app
-Add `silent = true` to that app's rule. See [[Per-app rules]].
+Add `silent = true` to that app's rule. See [[App rules]].
 
 ## No sound?
 - Check Windows' volume and that the speaker you expect is the default output.
